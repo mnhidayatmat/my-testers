@@ -94,6 +94,9 @@ permissions:
   actions: read
   issues: read   # bug_report: read the issue to reproduce
 
+env:
+  FLUTTER_VERSION: "3.44.2"
+
 jobs:
   plan:
     runs-on: ubuntu-latest
